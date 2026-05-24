@@ -1,0 +1,411 @@
+restaurant_id,restaurant_name,primary_cuisine,currency,avg_cost_two,aggregate_rating,votes,predicted_votes,has_online_delivery
+308022,Farzi Cafe,Modern Indian,Indian Rupees(Rs.),2200,4.3,4385,1991.5116977829678,False
+18339874,Farzi Cafe,Modern Indian,Indian Rupees(Rs.),1500,4.4,754,1782.3366372572796,False
+56618,AB's - Absolute Barbecues,European,Indian Rupees(Rs.),1400,4.6,6907,1433.8303971852029,False
+303960,Manhattan Brewery & Bar Exchange,Finger Food,Indian Rupees(Rs.),2000,4.6,2093,1186.9190688150602,False
+18337894,Prankster,Modern Indian,Indian Rupees(Rs.),1500,4.8,1478,1033.8948020316604,False
+17142792,Mama's Fish House,Hawaiian,Dollar($),70,4.9,1343,980.676726429865,False
+4959,Downtown - Diners & Living Beer Cafe,North Indian,Indian Rupees(Rs.),1800,4.4,3569,967.1568942842955,False
+17060869,Texas de Brazil,Brazilian,Dollar($),100,4.6,2324,914.6105922459813,False
+51705,Toit,Italian,Indian Rupees(Rs.),2000,4.8,10934,885.2469836127814,False
+17141990,Duke's Waikiki,Hawaiian,Dollar($),70,4.4,1492,876.2452694064832,False
+17061231,The Ravenous Pig,Pub Food,Dollar($),40,4.4,1998,866.5678267330459,False
+17294607,Rae's Coastal Cafe,American,Dollar($),40,4.9,548,859.6244756407334,False
+17092293,Bern's Steak House,American,Dollar($),70,4.7,3157,859.6244756407334,False
+17095236,Mr. Dunderbak's Biergarten and Marketplatz,European,Dollar($),40,4.9,1413,852.669146141368,False
+17259395,The Cafe,American,Dollar($),25,4.9,570,848.0671875812292,False
+17061296,Pom Pom's Teahouse and Sandwicheria,American,Dollar($),25,4.9,1457,848.0671875812292,False
+17058534,Earl of Sandwich,American,Dollar($),35,4.7,1341,844.4583150075894,False
+17061205,Yellow Dog Eats,American,Dollar($),35,4.9,1252,844.4583150075894,False
+17143970,Kona Brewing Company,American,Dollar($),35,4.7,764,844.4583150075894,False
+17099925,Red Mesa Cantina,Latin American,Dollar($),25,4.6,1629,843.9604144829926,False
+201340,The Cheesecake Factory,American,Emirati Diram(AED),270,4.7,2424,821.4513816696115,False
+18277179,Yum Yum Cha,Chinese,Indian Rupees(Rs.),1800,4.5,407,817.638492990834,False
+65055,Barbeque Nation,North Indian,Indian Rupees(Rs.),2000,4.4,3848,780.752356624451,False
+17093124,Columbia Restaurant,Cuban,Dollar($),40,4.4,1746,766.2279756192563,False
+130888,The Black Sheep Bistro,Seafood,Indian Rupees(Rs.),1500,4.7,681,763.2582664414306,False
+17059012,Hollerbach's Willow Tree Cafï¿½,German,Dollar($),40,4.8,1699,761.7623291880299,False
+17057397,'Ohana,Hawaiian,Dollar($),45,4.5,1151,759.7758278305316,False
+17143950,Yard House,American,Dollar($),40,4.6,1078,757.2019457841477,False
+72604,Coal Barbecues,North Indian,Indian Rupees(Rs.),1400,4.6,1267,755.6591687790253,False
+17580030,Global Grill,European,Dollar($),40,4.4,900,752.0156707028962,False
+17100307,Ella's Americana Folk Art Cafe,International,Dollar($),40,4.8,1715,749.3841446540858,False
+17334211,Kobe Hibachi & Sushi,American,Dollar($),25,4.6,214,747.0200853528834,False
+17330611,Cafe Le Rue @ The Landings,American,Dollar($),25,4.6,489,747.0200853528834,False
+6310406,The Food Hall by Todd English,American,Botswana Pula(P),1800,4.5,618,738.397876640733,False
+18241517,Boombox Brewstreet,North Indian,Indian Rupees(Rs.),1600,4.4,391,732.2428322751309,False
+3500505,Barbeque Nation,North Indian,Indian Rupees(Rs.),1600,4.4,66,732.2428322751309,False
+16519168,Martin's Corner,Goan,Indian Rupees(Rs.),1600,4.4,1115,732.2428322751309,False
+17095979,Red Mesa Restaurant,Breakfast,Dollar($),40,4.5,1203,727.5799977782173,False
+5702574,The Cheesecake Factory,American,Emirati Diram(AED),200,4.6,586,723.5718144728603,False
+17099856,Datz,Desserts,Dollar($),40,4.7,3074,715.3941015430414,False
+17294556,Miyabi Kyoto Japanese Steak House,Chinese,Dollar($),40,4.6,717,715.3213048670733,False
+17057925,Cafï¿½ Tu Tu Tango,New American,Dollar($),40,4.6,1293,715.3213048670733,False
+17580142,McGuire's Irish Pub & Brewery,Burger,Dollar($),40,4.9,2238,713.8055162649896,False
+17061237,Cevï¿½_che Tapas Bar & Restaurant,Spanish,Dollar($),40,4.4,981,711.400952386161,False
+17259243,Miyabi 9,Japanese,Dollar($),25,4.8,860,707.8975808558339,False
+17375072,Atlanta Highway Seafood Market,Sandwich,Dollar($),25,4.9,681,705.7736768049482,False
+17316603,Zoeys Pizzeria,Pizza,Dollar($),25,4.7,433,705.7736768049482,False
+17335173,Olive Tree Cafe,Indian,Dollar($),25,4.6,166,705.7018577123254,False
+17303642,Flatbread Neapolitan Pizzeria,Italian,Dollar($),25,4.6,615,705.7018577123254,False
+17096140,Rumba Island Bar & Grill,BBQ,Dollar($),25,4.6,1321,705.7018577123254,False
+17259368,Fong's Pizza,Chinese,Dollar($),25,4.6,728,705.7018577123254,False
+17293301,Mama's Boy Restaurant,Southern,Dollar($),10,4.5,849,704.3502339143263,False
+17064266,Hawkers Asian Street Fare,Asian,Dollar($),35,4.6,1293,702.6980943007351,False
+18303709,Burma Burma,Asian,Indian Rupees(Rs.),1500,4.6,563,684.5791642735248,False
+208939,AB's Absolute Barbecues,Indian,Emirati Diram(AED),160,4.8,2510,683.6183617952261,False
+18365987,Matchbox,Continental,Indian Rupees(Rs.),1500,4.8,245,672.8256340249735,False
+18384227,AB's - Absolute Barbecues,North Indian,Indian Rupees(Rs.),1600,4.9,859,670.2075823618584,False
+18269368,AB's Absolute Barbecues,Continental,Emirati Diram(AED),160,4.9,641,663.8343696476459,False
+17293281,Last Resort Grill,American,Dollar($),40,4.5,1821,660.7430564152501,False
+17335195,"Red Ginger Sushi, Grill & Bar",Sushi,Dollar($),40,4.5,208,660.7430564152501,False
+17615979,Mrs. Wilkes' Dining Room,American,Dollar($),40,4.5,1014,660.7430564152501,False
+17093135,Conch Republic Grill,Sandwich,Dollar($),40,4.5,844,660.7430564152501,False
+17258036,Centro,Italian,Dollar($),40,4.5,1109,660.7430564152501,False
+17258350,Flying Mango,BBQ,Dollar($),40,4.5,674,660.7430564152501,False
+17303670,Goldy's Breakfast Bistro,Breakfast,Dollar($),25,4.5,879,659.2715225602942,False
+130332,Club Cubana,Finger Food,Indian Rupees(Rs.),2000,4.4,646,646.2360407936483,False
+121120,Virgin Courtyard,Italian,Indian Rupees(Rs.),2200,4.4,817,646.2360407936483,False
+18233284,Farzi Cafe,International,Emirati Diram(AED),200,4.5,909,638.2541328166702,False
+17580539,The Grand Marlin,Caribbean,Dollar($),40,4.3,905,637.1026351041231,False
+17500767,Jim Shaw's Seafood Grill & Bar,Seafood,Dollar($),25,4.6,467,635.537584706964,False
+5602055,Rajasthan Al Malaki,Indian,Emirati Diram(AED),60,4.8,459,632.9225202020018,False
+17142535,Kimo's,Hawaiian,Dollar($),40,4.3,707,632.7522641252747,False
+17142297,Hula Grill,Hawaiian,Dollar($),40,4.3,1056,632.7522641252747,False
+120014,Barbeque Nation,North Indian,Indian Rupees(Rs.),1300,4.5,1450,632.3432336836098,False
+201531,Hard Rock Cafe,American,Emirati Diram(AED),300,4.5,1388,631.3913698292159,False
+18340881,Barbeque Nation,Indian,Emirati Diram(AED),150,4.5,307,631.3913698292159,False
+17616205,The Olde Pink House,American,Dollar($),70,4.4,1803,630.9262999013179,False
+17330546,Hunter's Pub,American,Dollar($),40,4.4,235,630.9262999013179,False
+17580021,Fisherman's Corner,Sandwich,Dollar($),40,4.4,747,630.9262999013179,False
+17580422,Peg Leg Pete's,Burger,Dollar($),40,4.4,1408,629.5250197753722,False
+17142096,Gazebo,Breakfast,Dollar($),25,4.4,552,629.521070280657,False
+17092801,Ceviche Tapas Bar & Restaurant,Breakfast,Dollar($),25,4.4,1007,629.521070280657,False
+17064031,Tibby's New Orleans Kitchen,Cajun,Dollar($),25,4.7,1412,629.3365240635449,False
+17335156,Tantra Asian Bistro,Asian,Dollar($),25,4.9,474,629.3365240635449,False
+17616487,Green Truck Pub,Burger,Dollar($),40,4.7,906,628.8960381679983,False
+17616266,Zunzi's,International,Dollar($),25,4.5,796,627.1543376588772,False
+17294279,The Bee's Knees,International,Dollar($),25,4.5,631,627.1543376588772,False
+16613649,Vivo Bar and Grill,Mediterranean,Dollar($),30,4.4,381,619.7903212673422,False
+16608059,1918 Bistro & Grill,Modern Australian,Dollar($),30,4.4,339,619.7903212673422,False
+16512333,Britto's Bar & Restaurant,North Indian,Indian Rupees(Rs.),1400,4.3,2191,615.8088542079631,False
+18385443,Koramangala Social,Continental,Indian Rupees(Rs.),1500,4.5,1288,614.0409820042028,False
+3000048,Barbeque Nation,North Indian,Indian Rupees(Rs.),1400,4.4,505,611.0642840559818,False
+5703500,Punjab Grill,Indian,Emirati Diram(AED),330,4.9,216,603.020465881664,False
+18381837,SpiceKlub,Indian,Emirati Diram(AED),150,4.4,281,602.897138854048,False
+18212135,Denny's,American,Emirati Diram(AED),190,4.6,207,598.89456826847,False
+17258496,Hickory Park,BBQ,Dollar($),25,4.5,1025,598.7009206063924,False
+17500819,Mandarin Chinese Restaurant,Chinese,Dollar($),25,4.5,302,598.7009206063924,False
+17303465,Bardenay,American,Dollar($),25,4.5,879,598.7009206063924,False
+17500911,Rookery,Burger,Dollar($),25,4.5,289,597.3710994204594,False
+17293409,Sr. Sol 1,Mexican,Dollar($),10,4.6,917,591.5011851566271,False
+17500759,Ingleside Village Pizza,Pizza,Dollar($),10,4.9,478,583.0444994538906,False
+17095098,Mazzaro's Italian Market,Italian,Dollar($),10,4.9,1424,583.0444994538906,False
+6301290,Vikings,Seafood,Botswana Pula(P),2000,4.2,677,578.8945406532538,False
+17144991,Coconuts Fish Cafe,Seafood,Dollar($),30,4.5,487,577.5549235535287,False
+123125,TGI Friday's,American,Indian Rupees(Rs.),1800,4.3,228,573.5662941500037,False
+16519268,La Plage,Seafood,Indian Rupees(Rs.),800,4.6,302,572.2666257931342,False
+17294552,Mellow Mushroom,Italian,Dollar($),25,4.4,433,571.6796528234462,False
+17615740,Crystal Beer Parlor,American,Dollar($),25,4.4,690,571.6796528234462,False
+17316038,Irish Democrat,American,Dollar($),25,4.4,430,571.6796528234462,False
+17093273,Daily Eats,American,Dollar($),25,4.4,803,571.6796528234462,False
+17374405,Houndstooth Grill & Tavern,American,Dollar($),25,4.4,239,571.6796528234462,False
+17304929,Fork,American,Dollar($),25,4.4,650,571.6796528234462,False
+17305123,Lucianos Italian Restaurant,Italian,Dollar($),25,4.4,360,571.6796528234462,False
+17061253,Ethos Vegan Kitchen,American,Dollar($),25,4.4,797,571.6796528234462,False
+17334212,Oakwood Cafe,BBQ,Dollar($),10,4.9,249,568.4105712011094,False
+17615924,Leopold's Ice Cream,Desserts,Dollar($),10,4.6,880,568.3527103159412,False
+17580160,New Yorker Deli & Pizzeria,Italian,Dollar($),10,4.6,792,568.3527103159412,False
+18416632,The Great Indian Pub,North Indian,Indian Rupees(Rs.),1500,4.9,50,566.6690766799376,False
+18277098,Genghis Grill,Asian,Emirati Diram(AED),180,4.6,81,565.7583185642154,False
+17304533,Brick 29,American,Dollar($),40,4.4,487,555.8617808126146,False
+8913,Pirates of Grill,North Indian,Indian Rupees(Rs.),2000,4.1,2806,552.9602256802526,False
+6317637,Le Petit Souffle,French,Botswana Pula(P),1100,4.8,314,551.4866130292323,False
+6309903,Silantro Fil-Mex,Filipino,Botswana Pula(P),800,4.9,1070,551.4866130292323,False
+6318433,Silantro Fil-Mex,Filipino,Botswana Pula(P),800,4.8,294,551.4866130292323,False
+17145495,Marukame Udon,Japanese,Dollar($),10,4.9,602,548.6454179517192,False
+17580511,Original Georgios Authentic Greek Food,Greek,Dollar($),10,4.7,816,546.998643916563,False
+17145077,Star Noodle,Asian,Dollar($),10,4.6,723,546.9429588130338,False
+17375047,Eat at Thai,Thai,Dollar($),10,4.6,357,546.9429588130338,False
+17316744,Shorts Burger and Shine,Burger,Dollar($),10,4.9,820,545.7834711837849,False
+16604911,Bridge Road Brewers,Pizza,Dollar($),20,4.6,237,542.3949306293105,False
+17144717,Giovanni's Shrimp Truck,Seafood,Dollar($),25,4.5,691,539.1601416261258,False
+17057591,Bahama Breeze Island Grille,Caribbean,Dollar($),45,4.3,910,534.9061988939352,False
+17093600,Taco Bus,Mexican,Dollar($),10,4.5,1868,534.8634801568934,False
+17330609,Mark's City Grille,American,Dollar($),25,4.5,345,533.8436227585531,False
+17452342,Blue Orchid Thai Restaurant,Thai,Dollar($),25,4.5,799,533.8436227585531,False
+18157413,Molecule Air Bar,Continental,Indian Rupees(Rs.),1500,4.2,1809,532.55290650851,False
+18252386,BRONX Bar Exchange,Chinese,Indian Rupees(Rs.),2100,4.1,569,527.3391654431858,False
+18439634,ECHOES Koramangala,Continental,Indian Rupees(Rs.),950,4.7,276,524.3314897285311,False
+17060516,Seasons 52 Fresh Grill,American,Dollar($),60,4.4,1685,522.1905896485738,False
+17059541,Maggiano's Little Italy,Italian,Dollar($),50,4.4,886,522.1905896485738,False
+18418247,feel ALIVE,North Indian,Indian Rupees(Rs.),1200,4.7,69,516.954861977429,False
+2900633,Barbeque Nation,Mediterranean,Indian Rupees(Rs.),1200,4.6,154,516.9022297849357,False
+130535,The Fisherman's Wharf,Continental,Indian Rupees(Rs.),1100,4.6,555,516.9022297849357,False
+130409,Baba Au Rhum,Italian,Indian Rupees(Rs.),800,4.5,280,510.2367421747629,False
+17334213,Dub's High on the Hog,BBQ,Dollar($),25,4.4,207,509.7446890134682,False
+6300010,Spiral - Sofitel Philippine Plaza Manila,European,Botswana Pula(P),6000,4.9,621,501.28533063018307,False
+18435794,PitStop BrewPub,Continental,Indian Rupees(Rs.),1250,4.4,166,498.8458198522,False
+16541849,The Fisherman's Wharf,Continental,Indian Rupees(Rs.),1100,4.4,323,498.8458198522,False
+18429166,The Classroom,North Indian,Indian Rupees(Rs.),1200,4.4,146,498.8458198522,False
+130567,Souza Lobo,North Indian,Indian Rupees(Rs.),1300,4.3,918,497.0512747578585,False
+17580349,Tu-Do Vietnamese Restaurant,Asian,Dollar($),10,4.5,828,494.56461352798595,False
+17142519,Kihei Caffe,American,Dollar($),10,4.5,695,494.56461352798595,False
+130275,Burger Factory,Fast Food,Indian Rupees(Rs.),1100,4.8,415,493.9221065773969,False
+209703,Din Tai Fung,Asian,Emirati Diram(AED),160,4.3,661,490.405474333105,False
+16654702,Lake House Restaurant,Italian,Dollar($),70,4.3,204,490.405474333105,False
+17375198,Antebellum,American,Dollar($),40,4.3,164,490.405474333105,False
+17616348,J. Christopher's,Breakfast,Dollar($),25,4.3,710,489.31272423171566,False
+208778,SALT,Fast Food,Emirati Diram(AED),100,4.3,1351,486.9855921617116,False
+6314987,Locavore,Filipino,Botswana Pula(P),1100,4.8,532,485.8584821594424,False
+7471,Cafe Parmesan,Italian,Indian Rupees(Rs.),1000,4.5,799,485.1439573337163,False
+18353121,Flechazo,Asian,Indian Rupees(Rs.),1200,4.4,983,482.4008769763698,False
+17316751,The Hamburg Inn No. 2 Inc.,American,Dollar($),10,4.5,488,482.1476538515113,False
+17500847,Natalia's,European,Dollar($),70,4.2,379,482.10183496929886,False
+6315438,NIU by Vikings,Seafood,Botswana Pula(P),3000,4.7,535,472.87800010999706,False
+18253896,Tamba,Indian,Emirati Diram(AED),500,4.7,201,466.1525842498121,False
+18254160,Carnival By Tresind,Indian,Emirati Diram(AED),500,4.9,322,466.1525842498121,False
+208850,Tresind - Nassima Royal Hotel,Indian,Emirati Diram(AED),500,4.9,1352,466.1525842498121,False
+18254537,Nowhere Terrace Brewpub Cafe,Continental,Indian Rupees(Rs.),1600,4.1,214,463.50109210863144,False
+306946,Cafe Delhi Heights,Continental,Indian Rupees(Rs.),2000,4.0,1840,462.065984491512,False
+17064405,Tako Cheena by Pom Pom,Asian,Dollar($),10,4.4,570,460.37803222041066,False
+17293422,Transmetropolitan,Italian,Dollar($),10,4.4,1098,460.37803222041066,False
+17375049,Hoka-Hoka Japanese Steak & Sushi,Chinese,Dollar($),10,4.4,267,460.37803222041066,False
+5600642,Katis Restaurant,Indian,Emirati Diram(AED),65,4.3,316,459.47758321541505,False
+17257684,A Dong Restaurant,Asian,Dollar($),10,4.4,659,457.8761710626128,False
+17303772,Los Beto's,Mexican,Dollar($),10,4.4,660,453.6231303133213,False
+2600303,Kebabsville - Sayaji Hotel,North Indian,Indian Rupees(Rs.),1800,4.3,128,452.3680383957831,False
+17095222,The Moon Under Water,British,Dollar($),25,4.1,1020,448.910912196791,False
+17304733,Boise Fry Company,American,Dollar($),10,4.4,823,447.08882125307537,False
+17334348,Christian and Jake's Bistro,Desserts,Dollar($),10,4.4,122,447.08882125307537,False
+17580074,Ichiban,Japanese,Dollar($),25,4.3,765,445.6717034733457,False
+309015,Bunker,Continental,Indian Rupees(Rs.),1300,4.2,248,444.4814014840448,False
+17259248,Jethro's BBQ,American,Dollar($),25,4.3,699,444.33344549921395,False
+17303480,Bittercreek Ale House,American,Dollar($),25,4.3,555,444.33344549921395,False
+17092799,Ceviche Tapas Bar & Restaurant,Spanish,Dollar($),25,4.1,986,443.90313010222576,False
+17259200,Waterfront Seafood Market,Seafood,Dollar($),40,4.2,530,441.85375269689484,False
+17330048,Buckhead Bar and Grill,Seafood,Dollar($),40,4.2,722,441.85375269689484,False
+8241,7 Degrees Brauhaus,Continental,Indian Rupees(Rs.),3200,4.2,1193,439.20427000120446,False
+17579928,Cactus Flower Cafe,Latin American,Dollar($),25,4.2,1268,438.2851842558209,False
+18189371,Din Tai Fung,Chinese,Botswana Pula(P),1000,4.4,336,428.4545119005337,False
+17294712,Takosushi,Mexican,Dollar($),40,4.2,647,428.18300698679144,False
+5701729,Sofra Istanbul,Turkish,Emirati Diram(AED),70,4.3,224,423.7910018159238,False
+6304287,Izakaya Kikufuji,Japanese,Botswana Pula(P),1200,4.5,591,419.4664283355016,False
+17293915,The Royal Peasant,Bar Food,Dollar($),10,4.4,546,419.43383103592174,False
+6314302,Sambo Kojin,Japanese,Botswana Pula(P),1500,4.8,229,419.11011536210094,False
+6318506,Ooma,Japanese,Botswana Pula(P),1500,4.9,365,419.11011536210094,False
+18409224,Pier 38,Persian,Indian Rupees(Rs.),1200,4.6,177,417.7735738211876,False
+17316381,Atlas World Grill,International,Dollar($),40,4.3,428,416.18226983617024,False
+2900012,Mainland China,Chinese,Indian Rupees(Rs.),1500,4.3,345,412.3247706187033,False
+17295109,Frog Hollow Tavern,American,Dollar($),40,4.3,368,411.7035767883227,False
+17293205,Five & Ten,American,Dollar($),40,4.3,755,411.7035767883227,False
+17259340,Django,French,Dollar($),40,4.3,532,411.7035767883227,False
+17304691,Barbacoa Restaurant,Latin American,Dollar($),70,4.1,538,407.9010022960277,False
+18022206,Antares,Seafood,Indian Rupees(Rs.),2000,4.2,367,407.57448205858657,False
+17335168,Osaka,Japanese,Dollar($),40,4.2,141,405.6345082587722,False
+17143336,Sansei Seafood Restaurant & Sushi Bar,Japanese,Dollar($),40,4.2,807,405.6345082587722,False
+3000001,That's Y Food,North Indian,Indian Rupees(Rs.),1400,4.2,299,405.02642938174836,False
+17294850,Thai Kitchen,Thai,Dollar($),35,4.3,317,404.43080112762016,False
+17057797,Bosphorous Turkish Cuisine,Mediterranean,Dollar($),40,4.2,568,404.4162043702499,False
+17096198,Salt Rock Grill,American,Dollar($),40,4.2,1363,404.4162043702499,False
+17143282,Roy's,Asian,Dollar($),70,4.2,531,404.4162043702499,False
+17258154,Court Avenue Brewing Company,American,Dollar($),40,4.2,370,404.4162043702499,False
+17580476,Native Cafe,Breakfast,Dollar($),25,4.2,591,403.5146706642371,False
+5704168,Salt,Fast Food,Emirati Diram(AED),100,4.2,228,401.59475503413614,False
+17615855,Huey's On The River,Breakfast,Dollar($),40,4.1,802,400.72046668976435,False
+121312,Mocha,Continental,Indian Rupees(Rs.),1400,4.0,428,400.3994663821836,False
+306046,SodaBottleOpenerWala,Parsi,Indian Rupees(Rs.),1300,4.0,2843,399.023777971959,False
+17579992,Dharma Blue,Seafood,Dollar($),40,4.1,669,397.56148959777613,False
+305905,Hard Rock Cafe,Mediterranean,Indian Rupees(Rs.),2500,4.1,1949,395.17699637980706,False
+121552,Brooklyn Central,American,Indian Rupees(Rs.),1600,4.2,676,391.76117367665626,False
+18025114,Bottles and Barrels,North Indian,Indian Rupees(Rs.),1850,4.0,242,391.0415652591074,False
+4719,India on my Plate - Fortune Select Excalibur,North Indian,Indian Rupees(Rs.),2000,4.0,111,391.0415652591074,False
+17580453,Cactus Flower Cafe Navarre,Mexican,Dollar($),25,4.2,635,387.9446846527835,False
+18208920,Quaff,American,Indian Rupees(Rs.),1750,4.1,353,387.1843910610253,False
+17060320,Raglan Road Irish Pub and Restaurant,Irish,Dollar($),50,4.3,782,386.7490521523446,False
+54162,The Black Pearl,North Indian,Indian Rupees(Rs.),1400,4.1,5385,386.73584393936915,False
+6308205,Wildflour Cafe + Bakery,Cafe,Botswana Pula(P),1500,4.4,392,383.4771460917385,False
+18335583,Brick Kitchen,North Indian,Indian Rupees(Rs.),900,4.3,325,382.6460286783223,False
+18138430,The Mad Teapot/The Wishing Chair,Cafe,Indian Rupees(Rs.),1000,4.4,83,382.63779135447686,False
+18359919,Onesta,Pizza,Indian Rupees(Rs.),600,4.6,781,378.7391462801702,False
+18366652,Onesta,Pizza,Indian Rupees(Rs.),600,4.6,627,378.7391462801702,False
+17316374,A & A Pagliai's Pizza,Pizza,Dollar($),25,4.3,485,377.5250976892378,False
+17330604,Burt's Butcher Shoppe and Eatery,Steak,Dollar($),25,4.3,213,377.5250976892378,False
+17330638,The Black Cow,American,Dollar($),25,4.3,287,377.5250976892378,False
+5601340,Aroos Damascus,Arabian,Emirati Diram(AED),60,4.2,444,374.3952221368987,False
+17303655,Bar Gernika Basque Pub & Eatery,European,Dollar($),10,4.3,303,373.4141507072778,False
+3400325,MoMo Cafe,North Indian,Indian Rupees(Rs.),2000,4.0,45,372.9093599250456,False
+17293890,The National,International,Dollar($),40,4.1,465,367.82785884864586,False
+17293870,Shokitini,Asian,Dollar($),25,4.2,550,366.4061535403898,False
+17375089,Re-Cess,American,Dollar($),25,4.2,319,366.4061535403898,False
+17374921,2 Dog,American,Dollar($),25,4.2,350,366.4061535403898,False
+17143705,Wailana Coffee House,American,Dollar($),25,4.2,694,366.4061535403898,False
+17334958,Texas Roadhouse,American,Dollar($),25,4.2,197,366.4061535403898,False
+5602377,Paper Fig,Cafe,Emirati Diram(AED),150,4.5,143,366.40198480337153,False
+17293873,Trappeze Pub,Burger,Dollar($),25,4.2,579,365.59143995561465,False
+17501268,Zen Japanese Steakhouse and Sushi Bar,Japanese,Dollar($),40,4.1,314,364.96473293159886,False
+2900640,Chai Break,Italian,Indian Rupees(Rs.),800,4.3,69,364.9537090984469,False
+18281955,Djinggs,Asian,Indian Rupees(Rs.),1500,4.1,105,364.41747139989985,False
+17330311,Meritage,American,Dollar($),40,4.1,302,363.8682783805531,False
+5701446,Olive Garden,Italian,Emirati Diram(AED),230,4.1,422,363.8682783805531,False
+17316018,Granite City Food & Brewery,American,Dollar($),40,4.1,429,363.8682783805531,False
+17501279,Bonefish Grill,American,Dollar($),40,4.1,293,363.8682783805531,False
+17315883,Biaggi's Ristorante Italiano,Italian,Dollar($),40,4.1,365,363.8682783805531,False
+17259169,Tursi's Latin King,American,Dollar($),70,4.1,476,363.8682783805531,False
+3400105,Pizza Hut,Italian,Indian Rupees(Rs.),700,4.4,134,356.42635955082005,False
+18361778,Ninkasi Imperial Brews & Cookery,North Indian,Indian Rupees(Rs.),3000,4.2,77,354.44933626071463,False
+17374819,Longstreet Cafe,Southern,Dollar($),10,4.3,298,353.64486333848686,False
+17293880,Big City Bread Cafe,Breakfast,Dollar($),10,4.3,558,349.5540690797401,False
+17100547,The Refinery,Seafood,Dollar($),40,4.0,875,348.32157339913147,False
+16512168,Ritz Classic,Goan,Indian Rupees(Rs.),600,4.5,840,348.3148402044232,False
+17558684,Berry Patch Restaurant,American,Dollar($),10,4.3,96,345.48550011819236,False
+17334364,Farm To Fork,American,Dollar($),10,4.3,244,345.48550011819236,False
+17501298,Greek Corner Deli,Desserts,Dollar($),10,4.3,244,345.48550011819236,False
+6318213,Balay Dako,Filipino,Botswana Pula(P),1200,4.5,211,344.32997170808693,False
+70894,Maplai,South Indian,Indian Rupees(Rs.),1000,4.2,1714,342.28423114912835,False
+6309455,Mad Mark's Creamery & Good Eats,American,Botswana Pula(P),900,4.2,488,342.0363142370046,False
+2900044,Mamma Mia - Mayfair Lagoon,Cafe,Indian Rupees(Rs.),1400,4.1,256,342.0356059457641,False
+18381226,The Grill Mill,North Indian,Indian Rupees(Rs.),1500,4.0,209,338.833372272945,False
+18261703,Barcelos,Portuguese,Indian Rupees(Rs.),1400,4.0,322,338.833372272945,False
+17145408,Monkeypod Kitchen by Merriman,Burger,Dollar($),40,4.2,485,338.7310487651906,False
+121553,Kylin Experience,Japanese,Indian Rupees(Rs.),1600,4.1,300,337.94298962178334,False
+6300002,Heat - Edsa Shangri-La,Seafood,Botswana Pula(P),4000,4.4,270,336.67163100179306,False
+17616368,Lulu's Chocolate Bar,Coffee and Tea,Dollar($),10,4.3,456,335.5055734926575,False
+17558738,Blue House Cafe,Coffee and Tea,Dollar($),10,4.3,88,335.5055734926575,False
+305670,Made In Punjab,North Indian,Indian Rupees(Rs.),1500,4.0,1595,334.8034548813633,False
+6314605,Sodam Korean Restaurant,Korean,Botswana Pula(P),700,4.3,223,332.0515423613928,False
+18255106,Uptown Fresh Beer Cafe,Finger Food,Indian Rupees(Rs.),2500,4.1,230,331.79298008972467,False
+17303990,Shige Japanese Cuisine,Japanese,Dollar($),25,4.1,393,330.65347958080156,False
+70890,Fusilli Reasons,Italian,Indian Rupees(Rs.),350,4.6,1510,330.4338399465148,False
+17258136,Cool Basil,Asian,Dollar($),25,4.1,496,329.6598238147294,False
+17580350,Tuscan Oven,Italian,Dollar($),25,4.1,502,329.6598238147294,False
+17092257,BellaBrava,American,Dollar($),25,4.1,921,329.6598238147294,False
+17615597,B. Matthew's Eatery,American,Dollar($),25,4.1,683,329.6598238147294,False
+17293180,DePalma's Italian Cafe - East Side,American,Dollar($),25,4.1,387,329.6598238147294,False
+17294441,Giuseppe's Pizza & Italian Specialities,Desserts,Dollar($),25,4.1,430,329.6598238147294,False
+17316802,BlackStone,American,Dollar($),25,4.1,294,329.6598238147294,False
+17375077,Shenanigan's Irish Pub,Bar Food,Dollar($),25,4.1,171,329.6598238147294,False
+18289126,Parker's,Cafe,Emirati Diram(AED),170,4.3,386,328.5991344090267,False
+18385201,Cryo Lab,Desserts,Indian Rupees(Rs.),350,4.6,166,326.4138071911005,False
+111895,650 - The Global Kitchen,Chinese,Indian Rupees(Rs.),900,4.2,1582,326.28074157833214,False
+3400326,Tea'se Me - Rooftop Tea Boutique,Chinese,Indian Rupees(Rs.),1000,4.2,166,326.28074157833214,False
+3000016,On The Go,Italian,Indian Rupees(Rs.),1500,4.0,215,323.115833543736,False
+5701917,P.F. Chang's,Chinese,Emirati Diram(AED),250,4.2,435,318.8982453036449,False
+17330628,Wood Stone,Italian,Dollar($),40,4.0,264,318.79095927194237,False
+17580020,The Fish House,American,Dollar($),40,4.0,1270,318.79095927194237,False
+17616400,Rocks on the River,Pizza,Dollar($),70,4.0,687,318.79095927194237,False
+17303787,Mai Thai Restaurant,Sushi,Dollar($),40,4.0,340,318.79095927194237,False
+17316416,Devotay,Mediterranean,Dollar($),40,4.0,380,318.79095927194237,False
+17293229,Grit,International,Dollar($),10,4.2,800,315.58237545460213,False
+3400017,Pinch Of Spice,North Indian,Indian Rupees(Rs.),1000,4.2,177,315.51319509528565,False
+16519267,Calamari,Goan,Indian Rupees(Rs.),800,4.2,414,315.51319509528565,False
+16512336,Fat Fish,North Indian,Indian Rupees(Rs.),1000,4.2,856,315.51319509528565,False
+3001489,Batlivala & Khanabhoy,Parsi,Indian Rupees(Rs.),1200,4.2,40,314.17572627959237,False
+17304741,The Egg Factory,Breakfast,Dollar($),10,4.3,422,312.4770992330099,False
+17316771,Taste of India,Indian,Dollar($),25,4.2,186,311.2883573332437,False
+17316449,Jimmy Jack's Rib Shack,BBQ,Dollar($),25,4.2,259,311.2883573332437,False
+17501308,Martin's BBQ,BBQ,Dollar($),25,4.2,288,311.2883573332437,False
+17334034,Thai Garden,Thai,Dollar($),25,4.2,111,311.2883573332437,False
+17293273,La Dolce Vita Ristorante,Italian,Dollar($),40,4.1,464,305.43216530831234,False
+3000014,Sree Annapoorna,South Indian,Indian Rupees(Rs.),400,4.3,225,305.23100895807966,False
+6300781,Buffet 101,Asian,Botswana Pula(P),2000,4.0,520,303.2828500331392,False
+110516,The Garden Cafe - The Fern,North Indian,Indian Rupees(Rs.),1200,4.1,192,301.0015694912342,False
+17334390,Soho Hibachi,Japanese,Dollar($),10,4.3,116,300.8187364793519,False
+17303684,Guido's Original New York Style Pizza,Pizza,Dollar($),10,4.3,410,299.9144675773932,False
+17335158,Front Street Brewery,American,Dollar($),10,4.3,123,299.9144675773932,False
+17616076,SOHO South Cafe,Cafe,Dollar($),25,4.3,719,297.6973605842103,False
+3000195,Valarmathi Kongunaatu Samayal,South Indian,Indian Rupees(Rs.),350,4.5,380,297.61093211283855,False
+17334846,Los Agaves,Mexican,Dollar($),25,4.1,157,296.53099341763186,False
+113702,@Mango,North Indian,Indian Rupees(Rs.),800,4.1,769,293.5475771307368,False
+17330137,Country's Barbecue,BBQ,Dollar($),25,4.0,353,288.808757066341,False
+17304486,Texas Roadhouse,American,Dollar($),25,4.0,369,288.808757066341,False
+17294623,Rhinehart's Oyster Bar,Bar Food,Dollar($),25,4.0,456,288.808757066341,False
+17501292,Greek Village,American,Dollar($),25,4.0,316,288.808757066341,False
+17258522,HuHot Mongolian Grill,Asian,Dollar($),25,4.0,411,288.808757066341,False
+17293186,DePalma's Italian Cafe - Downtown,American,Dollar($),25,4.0,353,288.808757066341,False
+17616203,Goose Feathers Cafe and Bakery,Breakfast,Dollar($),10,4.2,680,288.21187804374495,False
+17294836,Rhinehart's Oyster Bar,Burger,Dollar($),25,4.0,326,288.16611368899544,False
+3400059,Peshawri - ITC Mughal,North Indian,Indian Rupees(Rs.),2500,4.3,133,287.92480274386196,False
+17616222,Vic's On The River,American,Dollar($),70,4.1,558,286.9034453055669,False
+110395,Swati Snacks,Fast Food,Indian Rupees(Rs.),450,4.4,697,286.21790180768534,False
+17211719,Blue Point Grill,Seafood,Dollar($),70,4.0,542,285.44271655205495,False
+17303478,Big Jud's,American,Dollar($),10,4.2,334,284.8552532771043,False
+17500872,Papouli's Mediterranean Cafe & Market,Greek,Dollar($),10,4.2,223,284.8552532771043,False
+17334398,Home Plate Grill,American,Dollar($),10,4.2,112,284.8552532771043,False
+17141447,Aloha Mixed Plate,Asian,Dollar($),10,4.2,874,284.8552532771043,False
+17293169,Clocked,American,Dollar($),10,4.2,613,284.8552532771043,False
+17316201,Thai Moon Restaurant,Chinese,Dollar($),10,4.2,220,284.8552532771043,False
+17259625,Zombie Burger + Drink Lab,Burger,Dollar($),10,4.2,943,284.22137669153267,False
+111826,Yanki Sizzlers,Continental,Indian Rupees(Rs.),1200,4.1,1041,282.6256403196389,False
+18408600,Food Fever,Chinese,Indian Rupees(Rs.),900,4.2,49,282.57362359039206,False
+2600230,Manohar Dairy And Restaurant,North Indian,Indian Rupees(Rs.),400,4.4,243,281.64476461386994,False
+17330309,Mellow Mushroom,Pizza,Dollar($),25,4.1,192,280.0546644909416,False
+17303646,Flying Pie Pizzaria,Pizza,Dollar($),25,4.1,550,280.0546644909416,False
+17334853,Machine Shed Restaurant,American,Dollar($),25,4.1,100,280.0546644909416,False
+17678218,Smok'n Pig B-B-Q,BBQ,Dollar($),25,4.1,575,280.0546644909416,False
+17334965,Trattoria Tiramisu,Italian,Dollar($),25,4.1,117,280.0546644909416,False
+17334763,Exotic Thai Restaurant,Thai,Dollar($),25,4.1,256,280.0546644909416,False
+17316278,Exotic India,Indian,Dollar($),25,4.1,160,280.0546644909416,False
+17295033,The Chop House,Steak,Dollar($),40,4.0,360,278.1039905130353,False
+17304726,Tucanos,Brazilian,Dollar($),40,4.0,435,278.1039905130353,False
+17621755,El Fredo Pizza,Pizza,Dollar($),40,4.0,280,278.1039905130353,False
+17330615,Mongo The Mongolian Fire Pit,Asian,Dollar($),10,4.2,355,276.6216779838928,False
+18255654,Hobing Korean Dessert Cafe,Cafe,Botswana Pula(P),600,4.5,118,272.5152403377861,False
+2600109,Sagar Gaire Fast Food,Fast Food,Indian Rupees(Rs.),250,4.9,427,271.4239554510915,False
+18430785,Communiti,Continental,Indian Rupees(Rs.),1200,4.2,334,269.4315542143369,False
+18133510,Barbeque Nation,North Indian,Indian Rupees(Rs.),1600,4.0,299,269.3917843195669,False
+17293877,Taqueria Del Sol,Mexican,Dollar($),10,4.1,543,269.1731907470807,False
+17294883,El Kiosco Mexican Restaurant,Mexican,Dollar($),10,4.2,300,267.44669066356215,False
+17500695,Downtown Grill,Steak,Dollar($),70,4.0,195,261.2276952760069,False
+3500011,Kalsang Friends Corner,Chinese,Indian Rupees(Rs.),750,4.2,406,257.6457156218501,False
+3000062,Cream Centre,North Indian,Indian Rupees(Rs.),1000,4.0,203,257.15796500572173,False
+18376208,Derby,Fast Food,Emirati Diram(AED),40,4.1,33,256.98196091443725,False
+17294014,Viva! Argentine Cuisine,Desserts,Dollar($),10,4.1,374,256.26528196194533,False
+17375060,Hawg Wild BBQ & Catfish House,BBQ,Dollar($),10,4.1,235,256.26528196194533,False
+18369743,Bella Cucina - Le Meridien Gurgaon,Italian,Indian Rupees(Rs.),4000,4.1,38,255.94783312717885,False
+17295069,The Taj of India,Indian,Dollar($),25,4.0,227,254.98970112291994,False
+17330087,Chef Lee's Peking Restaurant,Chinese,Dollar($),25,4.0,335,254.98970112291994,False
+17334782,Granite City Food & Brewery,American,Dollar($),25,4.0,199,254.98970112291994,False
+17334718,China Cafe,Chinese,Dollar($),25,4.0,112,254.98970112291994,False
+17621946,Trattoria Fresco,Italian,Dollar($),25,4.0,271,254.98970112291994,False
+121335,Pirates of Grill,North Indian,Indian Rupees(Rs.),1200,4.0,1022,254.9827166171302,False
+18343001,Cafe Sante,Cafe,Indian Rupees(Rs.),1100,4.3,62,252.1835812332346,False
+17375180,Moonie's Texas Barbecue,BBQ,Dollar($),10,4.1,182,248.8551922571758,False
+17333836,Filling Station,American,Dollar($),10,4.1,122,248.8551922571758,False
+17334219,Pie Slingers Pizzeria,Italian,Dollar($),10,4.1,144,248.8551922571758,False
+17616590,Henry's,American,Dollar($),10,4.1,287,248.8551922571758,False
+3500010,Black Pepper Restaurant,North Indian,Indian Rupees(Rs.),1200,4.0,175,247.60956902979223,False
+17316208,Ting's Red Lantern,Chinese,Dollar($),10,4.2,347,247.25853120762187,False
+18306533,The Brewhouse,Continental,Indian Rupees(Rs.),2500,4.1,56,244.12544001637895,False
+2600031,10 Downing Street,North Indian,Indian Rupees(Rs.),1000,4.0,257,241.47339618997387,False
+5600960,Al Mukhtar Bakery,Bakery,Emirati Diram(AED),50,4.2,142,241.3950801642781,False
+71492,Ciclo Cafe,Cafe,Indian Rupees(Rs.),1100,4.1,1004,241.09333211439085,False
+17315995,El Super Burrito,Mexican,Dollar($),10,4.1,190,240.597846370046,False
+17501143,El Jalisciense Mexican Restaurant,Mexican,Dollar($),10,4.1,181,240.597846370046,False
+17582546,El Herradero,Mexican,Dollar($),10,4.1,365,240.597846370046,False
+17333882,Los Pablos,Mexican,Dollar($),10,4.1,114,240.597846370046,False
+56464,Glen's Bakehouse,Bakery,Indian Rupees(Rs.),800,4.0,3533,238.2201038320704,False
+3000996,Yari,North Indian,Indian Rupees(Rs.),700,4.2,221,237.6009149179451,False
+6310470,Guevarra's,Filipino,Botswana Pula(P),1000,4.2,458,236.32550590673813,False
+17259335,Bandit Burrito,Breakfast,Dollar($),10,4.0,214,233.89512689789152,False
+66457,Pind,North Indian,Indian Rupees(Rs.),900,4.0,2272,233.5290740306706,False
+18182702,Nonna's Pasta & Pizzeria,Italian,Botswana Pula(P),850,4.0,72,233.38300815377877,False
+17259550,Mi Patria,Latin American,Dollar($),25,4.0,157,232.78696400535924,False
+16612550,5 Little Pigs,Breakfast,Dollar($),20,4.1,40,230.11000491853787,False
+18413814,Aangan Horizon,North Indian,Indian Rupees(Rs.),900,4.0,90,229.31579044649376,False
+17501301,Thai Pepper,Japanese,Dollar($),10,4.0,232,225.1592651550642,False
+17334197,Five Guys Burgers and Fries,Fast Food,Dollar($),10,4.1,142,224.853948910255,False
+17335219,Jimmy's Pancake House,American,Dollar($),10,4.0,85,224.4816770346078,False
+17375104,The Nacoochee Village Tavern & Pizzeria,Italian,Dollar($),10,4.0,161,224.4816770346078,False
+17621746,Diamond Thai Cuisine,Asian,Dollar($),10,4.0,303,224.4816770346078,False
+17293897,Ike & Jane,Sandwich,Dollar($),10,4.1,350,222.4288168518427,False
+17259166,Tsing Tsao South,Chinese,Dollar($),10,4.1,218,222.4288168518427,False
+17334082,Bailey's Bar-B-Que,BBQ,Dollar($),10,4.1,128,222.4288168518427,False
+17295115,Pho Bac,Vietnamese,Dollar($),10,4.1,270,222.4288168518427,False
+2600250,Chi Kitchen,Chinese,Indian Rupees(Rs.),1000,4.0,103,221.64113070812465,False
+113570,Turquoise Villa,Continental,Indian Rupees(Rs.),1200,4.0,535,220.67875014200987,False
+16519231,Cafe Al Fresco by Cantina Bodega,Cafe,Indian Rupees(Rs.),800,4.3,265,220.52940213572177,False
+18422475,Nagai,Japanese,Indian Rupees(Rs.),3300,4.3,56,219.39265138369404,False
+17294565,Nacho Mamas Burritos,Mexican,Dollar($),10,4.0,380,219.05171341393097,False
+17144732,Eggs 'n Things,Breakfast,Dollar($),10,4.0,535,210.9989121762789,False
+3400392,Thaaliwala,North Indian,Indian Rupees(Rs.),700,4.1,168,207.55197442102127,False

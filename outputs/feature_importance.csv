@@ -1,0 +1,16 @@
+feature,importance
+num__aggregate_rating,0.8046648307646289
+cat__rating_text_Not rated,0.04717146373942241
+cat__currency_Brazilian Real(R$),0.04168811366687501
+num__cost_usd_approx,0.0332794031084344
+bool__is_not_rated,0.03250012875070687
+bool__has_online_delivery,0.010891652626057345
+num__avg_cost_two,0.005637932998339242
+num__cuisine_count,0.0036628239905733347
+cat__rating_text_Poor,0.0024283765047242198
+num__price_range,0.0023701557330394135
+bool__has_table_booking,0.0015146138450599096
+cat__primary_cuisine_Cafe,0.0014681586848676205
+cat__primary_cuisine_Southern,0.0012625571383450987
+cat__primary_cuisine_South Indian,0.0010652815384279354
+cat__primary_cuisine_American,0.0009132321475331706
